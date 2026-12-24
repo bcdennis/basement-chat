@@ -13,7 +13,7 @@
   "dependencies": {
     "@alpinejs/intersect": "^3.12.3",
     "alpinejs": "^3.12.3",
-    "axios": "^1.4.0",
+    "axios": "^1.22.0",
     "laravel-echo": "^1.15.2",
     "pusher-js": "^7.6.0"
   },
